@@ -1,4 +1,4 @@
-# HCI – Usability Evaluation
+# Week 1: HCI – Usability Evaluation
 
 Project: Student Portal Dashboard
 
