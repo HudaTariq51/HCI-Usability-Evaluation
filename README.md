@@ -18,3 +18,16 @@ Repository Contents
 Purpose
 
 To understand usability problems and learn how to improve user experience through HCI principles.
+
+Week 2: Task-Centered Process & Task Analysis
+
+Practical Topic
+Campus Library Book Search & Reservation System
+
+Deliverables
+- Hierarchical Task Analysis (HTA) Diagram
+- Task Analysis Report
+
+Tools Used
+- Draw.io
+- Microsoft Word
