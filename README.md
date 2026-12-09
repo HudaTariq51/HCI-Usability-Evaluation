@@ -31,3 +31,15 @@ Deliverables
 Tools Used
 - Draw.io
 - Microsoft Word
+
+# Week 3: Development of Concrete Task Examples
+
+Practical Topic
+Campus Library Book Search & Reservation System
+
+Deliverables
+- Three Concrete Task Examples
+- User Expectation Matrices
+
+Tools Used
+- Microsoft Word
