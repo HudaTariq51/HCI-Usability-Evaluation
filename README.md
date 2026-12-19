@@ -55,3 +55,16 @@ Campus Library Book Search & Reservation System
 
 ## Tools Used
 - Microsoft Word
+
+# Week 5: User-Centered Design (UCD) Assumptions & Personas
+
+## Practical Topic
+Campus Library Book Search & Reservation System
+
+## Deliverables
+- User Assumptions
+- Two User Persona Profiles
+- Two Empathy Maps
+
+## Tools Used
+- Microsoft Word
