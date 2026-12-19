@@ -43,3 +43,15 @@ Campus Library Book Search & Reservation System
 
 ## Tools Used
 - Microsoft Word
+
+# Week 4: Evaluation of Designs via Task-Centered Walk-Through
+
+## Practical Topic
+Campus Library Book Search & Reservation System
+
+## Deliverables
+- Low-Fidelity Wireframes
+- Task-Centered Walk-Through Evaluation Report
+
+## Tools Used
+- Microsoft Word
