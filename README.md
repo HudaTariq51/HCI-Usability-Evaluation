@@ -68,3 +68,23 @@ Campus Library Book Search & Reservation System
 
 ## Tools Used
 - Microsoft Word
+
+
+# Week 6: Participatory Design & User Involvement Methods
+
+## Practical Topic
+Campus Library Book Search & Reservation System
+
+## Deliverables
+- Card Sorting Results Summary
+- Co-Design Requirements Document
+- User Feedback and Feature Preferences
+
+## Techniques Used
+- Participatory Design
+- Co-Design Session
+- Card Sorting
+
+## Tools Used
+- Microsoft Word
+
