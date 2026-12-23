@@ -55,6 +55,7 @@ Campus Library Book Search & Reservation System
 
 ## Tools Used
 - Microsoft Word
+- Figma
 
 # Week 5: User-Centered Design (UCD) Assumptions & Personas
 
